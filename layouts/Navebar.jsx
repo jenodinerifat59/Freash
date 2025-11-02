@@ -10,8 +10,9 @@ const Navebar = () => {
 
         <nav className='bg-[#FAE3B6]'>
 
-            <Contener className='flex justify-between items-center pt-[47px]'>
-          
+            <Contener className=' pt-[47px]  border-x-2 border-t-2 rounded-tl-lg rounded-tr-lg'>
+          <div className='px-[60px] flex justify-between items-center'>
+            
                     <div>
                         <Image src={Logo} alt="logo" />
                     </div>
@@ -30,6 +31,7 @@ const Navebar = () => {
 
                         <button className='border py-2.5 px-7 pounded bg-[#FDBB57]'>Sign up</button>
                     </div>
+          </div>
                
             </Contener>
         </nav>
